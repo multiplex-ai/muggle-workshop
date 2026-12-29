@@ -1,5 +1,5 @@
 // This is a simulation. The demo inbox and the journal live in this tab.
-const pageAfterVerification = 'signin';
+const pageAfterVerification = 'dashboard';
 
 const byId = id => document.getElementById(id);
 function show(id) {
