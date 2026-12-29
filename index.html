@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fieldnotes · Signup practice</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Fieldnotes</strong><span>Workshop demo</span><button id="reset" type="button">Start over</button></header>
+  <main>
+    <aside>
+      <p class="label">The walking journal</p>
+      <h2>Keep a record of the places you walk.</h2>
+      <p>Save a route, jot down a highlight and plan your next outing.</p>
+      <div class="print" aria-hidden="true"></div>
+    </aside>
+    <article aria-live="polite">
+      <section id="signup">
+        <p class="label">01 &nbsp; Create an account</p>
+        <h1>Start your journal</h1>
+        <p>Use the sample address below. The demo inbox opens here and no email leaves this page.</p>
+        <form id="create">
+          <label for="address">Practice email</label>
+          <input required type="email" id="address" readonly value="walker@example.test">
+          <button>Create account</button>
+        </form>
+      </section>
+      <section id="inbox" hidden>
+        <p class="label">02 &nbsp; Demo inbox</p>
+        <h1>Verify your email</h1>
+        <p>Welcome to Fieldnotes. Follow this link to open your dashboard.</p>
+        <a id="verify" class="button" href="#verify">Verify email</a>
+      </section>
+      <section id="signin" hidden>
+        <p class="label">Email verified</p>
+        <h1>Sign in</h1>
+        <p>Sign in again to reach your journal.</p>
+        <p class="hint">This is a practice screen. No password is needed. Record where you landed, then start over.</p>
+      </section>
+      <section id="dashboard" hidden>
+        <p class="label">Email verified</p>
+        <h1>Dashboard</h1>
+        <p>Welcome, Walker. Your journal is ready.</p>
+        <h3>Your first walk</h3>
+        <p>Bay Trail &nbsp; · &nbsp; 2.4 miles</p>
+        <button id="save" type="button">Save walk</button>
+      </section>
+    </article>
+  </main>
+  <footer>Practice only. Nothing is saved when you reload.</footer>
+</body>
+</html>
